@@ -3,7 +3,6 @@
 #include "Cat.hpp"
 #include "WrongAnimal.hpp"
 #include "WrongCat.hpp"
-#include <cstddef>
 
 void testNominalCase()
 {
