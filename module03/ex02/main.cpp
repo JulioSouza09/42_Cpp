@@ -23,4 +23,9 @@ int main(void) {
 	robot2.beRepaired(23);
 
 	robot3.attack("Bob");
+
+	std::cout << "================ COPY CONSTRUCTION ================" << std::endl;
+    FragTrap robot4(robot2);
+    robot4.attack("Tom");
+    robot4.highFiveGuys();
 }

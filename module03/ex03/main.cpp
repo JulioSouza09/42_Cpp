@@ -26,4 +26,10 @@ int main(void) {
 
 	robot3.whoAmI();
 	robot3.attack("Bob");
+	robot3.guardGate();
+
+	std::cout << "================ COPY CONSTRUCTION ================" << std::endl;
+    DiamondTrap robot4(robot2);
+    robot4.attack("Tom");
+    robot4.highFiveGuys(); 	
 }
