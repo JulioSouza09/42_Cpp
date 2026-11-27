@@ -4,7 +4,9 @@ ODIR 		:= obj
 SRC 		:= main.cpp \
 			   Animal.cpp \
 			   Dog.cpp \
-			   Cat.cpp
+			   Cat.cpp \
+			   WrongCat.cpp \
+			   WrongAnimal.cpp
 NAME 		:= polymorphism 
 OBJ 		:= $(patsubst %.cpp, $(ODIR)/%.o, $(SRC))
 
