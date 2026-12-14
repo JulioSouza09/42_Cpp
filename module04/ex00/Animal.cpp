@@ -5,11 +5,11 @@ Animal::Animal() : type("Animal") {
 }
 
 Animal::Animal(const Animal& other) : type(other.type){
-	std::cout << "An " << this->type << " was copied." << std::endl;
+	std::cout << "The " << this->type << " was copied." << std::endl;
 }
 
 Animal::~Animal() {
-	std::cout << "An " << this->type << " was destroyed." << std::endl;
+	std::cout << "The " << this->type << " of class Animal was destroyed." << std::endl;
 }
 
 Animal& Animal::operator=(const Animal &other) {

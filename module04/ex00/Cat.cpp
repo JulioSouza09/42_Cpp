@@ -6,11 +6,11 @@ Cat::Cat() {
 }
 
 Cat::Cat(const Cat &other) : Animal(other) {
-	std::cout << "A " << this->type << " was copied." << std::endl;
+	std::cout << "The " << this->type << " was copied." << std::endl;
 }
 
 Cat::~Cat() {
-	std::cout << "A" << this->type << " was destroyed." << std::endl;
+	std::cout << "The " << this->type << " of class Cat was destroyed." << std::endl;
 }
 
 Cat& Cat::operator=(const Cat &other) {
