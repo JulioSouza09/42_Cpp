@@ -5,14 +5,13 @@
 
 class WrongCat: public WrongAnimal
 {
-	protected:
-		std::string type;
-
 	public:
 		WrongCat();
 		WrongCat(const WrongCat&);
 		WrongCat& operator=(const WrongCat&);
 		~WrongCat();
+
+		void makeSound() const;
 };
 
 #endif

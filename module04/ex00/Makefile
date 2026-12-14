@@ -7,8 +7,8 @@ SRC 		:= main.cpp \
 			   Dog.cpp \
 			   Cat.cpp \
 			   WrongCat.cpp \
-			   WrongAnimal.cpp
-NAME 		:= polymorphism 
+			   WrongAnimal.cpp \
+NAME 		:= ex00 
 OBJ 		:= $(patsubst %.cpp, $(ODIR)/%.o, $(SRC))
 
 all: $(NAME)
