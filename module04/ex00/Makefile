@@ -1,6 +1,7 @@
 CC 			:= c++
 CPPFLAGS 	:= -Wall -Wextra -Werror -std=c++98
 ODIR 		:= obj
+IDIR		:= include
 SRC 		:= main.cpp \
 			   Animal.cpp \
 			   Dog.cpp \
@@ -17,7 +18,7 @@ $(NAME): $(OBJ)
 
 $(ODIR)/%.o: %.cpp
 	mkdir -p $(ODIR)
-	$(CC) $(CPPFLAGS) -c $< -o $@
+	$(CC) $(CPPFLAGS) -I$(IDIR) -c $< -o $@
 
 clean:
 	rm -rf $(ODIR)

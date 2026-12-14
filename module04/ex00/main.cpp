@@ -4,75 +4,36 @@
 #include "WrongAnimal.hpp"
 #include "WrongCat.hpp"
 
-void testNominalCase()
-{
-	const Animal* meta = new Animal();
-	const Animal* j = new Dog();
-	const Animal* i = new Cat();
-	std::cout << j->getType() << " " << std::endl;
-	std::cout << i->getType() << " " << std::endl;
-	i->makeSound(); //will output the cat sound!
-	j->makeSound();
-	meta->makeSound();
-	delete meta;
-	delete i;
-	delete j;
-}
+int main() {
+	{
+		const Animal* dog = new Dog();
+		const Animal* cat = new Cat();
+		const Animal* animal = new Animal();
 
-void testWrongAnimal()
-{
-	const WrongAnimal* meta = new WrongAnimal();
-	const Animal* j = new Dog();
-	const WrongAnimal* i = new WrongCat();
-	std::cout << j->getType() << " " << std::endl;
-	std::cout << i->getType() << " " << std::endl;
-	i->makeSound(); //will output the cat sound!
-	j->makeSound();
-	meta->makeSound();
-	delete meta;
-	delete i;
-	delete j;
-}
 
-void testAnimal()
-{
-	const Animal* a = new Animal();
-	const Animal* b = new Dog();
-	const Animal* c = NULL;
+		std::cout << dog->getType() << " " << std::endl;
+		dog->makeSound();
+		std::cout << cat->getType() << " " << std::endl;
+		cat->makeSound();
+		std::cout << animal->getType() << " " << std::endl;
+		animal->makeSound();
 
-	c = b;
+		delete dog;
+		delete cat;
+		delete animal;
+	}
 
-	
-	std::cout << c->getType() << " " << std::endl;
-	c->makeSound();
+	{
+		const WrongAnimal* animal = new WrongAnimal();
+		const WrongAnimal* cat = new WrongCat();
 
-	std::cout << b->getType() << " " << std::endl;
-	b->makeSound();
+		std::cout << animal->getType() << " " << std::endl;
+		animal->makeSound();
+		std::cout << cat->getType() << " " << std::endl;
+		cat->makeSound();
 
-	delete b;
-	delete a;
-}
-
-void testStackAllocation()
-{
-	const Animal a;
-	const Dog b;
-	const Cat c;
-}
-
-void testCopyConstructor()
-{
-	const Animal a;
-	const Animal b(a);
-	const Animal c = a;
-}
-
-int main(void)
-{
-	testNominalCase();
-	testWrongAnimal();
-	testAnimal();
-	testStackAllocation();
-	testCopyConstructor();
-	return 0;
+		delete animal;
+		delete cat;
+	}
+	return (0);
 }

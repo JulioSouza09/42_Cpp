@@ -1,19 +1,19 @@
 #include "Animal.hpp"
 
 Animal::Animal() : type("Animal") {
-	std::cout << "New Animal instance created" << std::endl;
+	std::cout << "New " << this->type << " created." << std::endl;
 }
 
-Animal::Animal(const Animal &other) {
-	this->type = other.type;
-	std::cout << "New Animal instance created via copy constructor" << std::endl;
+Animal::Animal(const Animal& other) : type(other.type){
+	std::cout << "An " << this->type << " was copied." << std::endl;
 }
 
 Animal::~Animal() {
-	std::cout << "Instance of Animal destroyed." << std::endl;
+	std::cout << "An " << this->type << " was destroyed." << std::endl;
 }
 
 Animal& Animal::operator=(const Animal &other) {
+	std::cout << "The " << this->type << " is now " << other.type << "." << std::endl;
 	if (this != &other) {
 		this->type = other.type;
 	}
