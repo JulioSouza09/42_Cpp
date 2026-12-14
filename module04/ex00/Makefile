@@ -7,7 +7,7 @@ SRC 		:= main.cpp \
 			   Dog.cpp \
 			   Cat.cpp \
 			   WrongCat.cpp \
-			   WrongAnimal.cpp \
+			   WrongAnimal.cpp
 NAME 		:= ex00 
 OBJ 		:= $(patsubst %.cpp, $(ODIR)/%.o, $(SRC))
 
